@@ -4,8 +4,7 @@ A reactive web application that demonstrates the internal mechanics of a blockch
 
 Built with **Vue 3**, **TypeScript**, and **Vite**.
 
-![Project Screenshot](public\app-preview.png)
-*(Note: Add a screenshot of your running app to the public folder and name it screenshot.png)*
+![Project Screenshot](public/app-preview.png)
 
 ## 🚀 Features
 
